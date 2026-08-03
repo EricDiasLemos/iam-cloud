@@ -1,0 +1,9 @@
+# Copie para terraform.tfvars e preencha com valores REAIS.
+# Nunca commite terraform.tfvars (ja esta no .gitignore).
+
+gcp_project_id               = "meu-projeto-de-teste-123456"
+gcp_region                   = "us-central1"
+project_name                 = "meu-projeto"
+grant_temporary_debug_access = false
+debug_access_user_email      = "seu-email@exemplo.com"
+debug_access_expiry          = "2026-12-31T23:59:59Z"

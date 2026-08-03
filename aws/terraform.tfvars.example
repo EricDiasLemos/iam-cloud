@@ -1,0 +1,8 @@
+# Copie este arquivo para terraform.tfvars e preencha com valores REAIS.
+# terraform.tfvars NUNCA deve ser commitado (ja esta no .gitignore).
+
+aws_region                       = "us-east-1"
+project_name                     = "meu-projeto"
+project_bucket_name              = "meu-bucket-de-teste"
+github_actions_oidc_provider_arn = "arn:aws:iam::000000000000:oidc-provider/token.actions.githubusercontent.com"
+github_repo                      = "seu-usuario/seu-repo"

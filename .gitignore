@@ -1,0 +1,18 @@
+# Terraform state - contem dados sensiveis
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Valores reais - nunca versionar
+terraform.tfvars
+*.auto.tfvars
+*.pem
+*.key
+
+# Logs de crash do Terraform
+crash.log
+crash.*.log
+
+# Diretorios de plugin
+.terraform.d/

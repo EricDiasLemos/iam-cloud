@@ -1,0 +1,9 @@
+# Copie para terraform.tfvars e preencha com valores REAIS.
+# Nunca commite terraform.tfvars nem a chave privada (ja esta no .gitignore).
+
+tenancy_ocid      = "ocid1.tenancy.oc1..aaaaaaaaexemplo"
+user_ocid         = "ocid1.user.oc1..aaaaaaaaexemplo"
+fingerprint       = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+private_key_path  = "~/.oci/oci_api_key.pem"
+region            = "sa-saopaulo-1"
+project_name      = "meu-projeto"
